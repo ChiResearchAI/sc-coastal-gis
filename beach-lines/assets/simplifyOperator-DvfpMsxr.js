@@ -1,0 +1,1 @@
+import{a,r,t}from"./operatorSimplify-CCtU2bSG.js";import{C as n,T as i,b as e,w as o}from"./index-Ba9xI1Re.js";function s(r){let t=o(r);return i(a(n(r),e(t),!1),t)}function c(a){return t(n(a),e(o(a)),!1)}r();export{c as n,s as t};

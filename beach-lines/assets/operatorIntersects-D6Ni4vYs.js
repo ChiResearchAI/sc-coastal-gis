@@ -1,0 +1,1 @@
+import{n}from"./OperatorIntersects-C-4iMO2p.js";var t=new n;function e(n,e){return t.accelerateGeometry(n,e,1)}function r(n,e,r){return t.execute(n,e,r,null)}function i(){return t.supportsCurves()}export{e as n,r,i as t};

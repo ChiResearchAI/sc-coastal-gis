@@ -82,6 +82,18 @@ describe("finding a place", () => {
     await page.getByRole("button", { name: /Parcel R1/ }).waitFor();
   });
 
+  it("searches an example address with one click, and from a link", async () => {
+    await page.route("**/api/addresses**", (route) => route.fulfill({
+      json: { matchedAddress: "1 CENTER ST", nearbyParcels: [{ id: PARCEL, pin: null, altPin: "R1", county: "Charleston", beachName: "Folly Beach" }] },
+    }));
+    await page.goto(url);
+    await page.getByRole("button", { name: "1 Center St, Folly Beach, SC" }).click();
+    await page.getByRole("button", { name: /Parcel R1/ }).waitFor();
+    expect(await page.getByLabel(/Street address/).inputValue()).toBe("1 Center St, Folly Beach, SC");
+    await page.goto(`${url}/?address=1+Center+St`);
+    await page.getByRole("button", { name: /Parcel R1/ }).waitFor();
+  });
+
   it("explains when address search is down", async () => {
     await page.route("**/api/addresses**", (route) => route.fulfill({ status: 503 }));
     await page.goto(url);

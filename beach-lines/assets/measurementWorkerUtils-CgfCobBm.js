@@ -1,0 +1,1 @@
+import{fk as e,tk as t}from"./index-Ba9xI1Re.js";function n(n){return e(n)||t(n)?0:1}export{n as t};
