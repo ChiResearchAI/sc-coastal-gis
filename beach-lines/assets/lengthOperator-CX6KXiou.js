@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-DRW34idl.js";import{BO as t,C as e,w as r}from"./index-BJBEI7ks.js";var i=n({lengthExecute:()=>a});function a(n,i={}){let{unit:a}=i,o=e(n).calculateLength2D();if(o&&a){let e=r(n);o=t(o,e,a)}return o}export{i as n,a as t};

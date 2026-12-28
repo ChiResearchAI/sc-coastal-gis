@@ -13,8 +13,8 @@ function read(): Route {
 }
 
 export function href({ selection, report }: Route): string {
-  if (!selection) return "/";
-  return `/?${selection.kind}=${selection.id}${report ? "&report" : ""}`;
+  if (!selection) return import.meta.env.BASE_URL;
+  return `${import.meta.env.BASE_URL}?${selection.kind}=${selection.id}${report ? "&report" : ""}`;
 }
 
 /** The selection lives in the address bar, so every view can be bookmarked and shared. */

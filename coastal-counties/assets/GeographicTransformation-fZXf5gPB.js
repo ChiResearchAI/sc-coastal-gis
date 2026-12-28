@@ -1,0 +1,1 @@
+export{tt as create,Et as createFromWKT}from"./index-DSAu5oFm.js";

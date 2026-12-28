@@ -1,4 +1,5 @@
 import esriConfig from "@arcgis/core/config.js";
+import { setLocale } from "@arcgis/core/intl.js";
 import { setAssetPath as setMapAssetPath } from "@arcgis/map-components";
 import { setAssetPath as setCalciteAssetPath } from "@esri/calcite-components";
 import { createRoot } from "react-dom/client";
@@ -15,8 +16,11 @@ import "./styles.css";
 import { App } from "./App";
 
 // Served from this site, never from a CDN.
-esriConfig.assetsPath = "/assets/arcgis";
-setMapAssetPath(new URL("/assets/map-components/", location.origin));
-setCalciteAssetPath(new URL("/assets/calcite/", location.origin));
+const assets = new URL(import.meta.env.VITE_ASSETS ?? `${import.meta.env.BASE_URL}assets/`, location.origin);
+esriConfig.assetsPath = new URL("arcgis", assets).href;
+setMapAssetPath(new URL("map-components/", assets));
+setCalciteAssetPath(new URL("calcite/", assets));
+
+setLocale("en");
 
 createRoot(document.getElementById("root")!).render(<App />);

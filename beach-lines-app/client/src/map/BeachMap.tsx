@@ -1,6 +1,7 @@
 import type { ArcgisMap } from "@arcgis/map-components/components/arcgis-map";
 import Map from "@arcgis/core/Map.js";
 import Extent from "@arcgis/core/geometry/Extent.js";
+import ColorBackground from "@arcgis/core/webmap/background/ColorBackground.js";
 import SimpleFillSymbol from "@arcgis/core/symbols/SimpleFillSymbol.js";
 import type MapView from "@arcgis/core/views/MapView.js";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -8,6 +9,9 @@ import type { Selection } from "../selection";
 import { createBasemap, createLayers } from "./layers";
 
 const COAST = new Extent({ xmin: -81.1, ymin: 31.95, xmax: -78.45, ymax: 33.95, spatialReference: { wkid: 4326 } });
+
+/** The imagery has no pictures of open water, so this shows there instead. */
+const OPEN_WATER = new ColorBackground({ color: "#2f5f6f" });
 
 interface Props {
   selection: Selection;
@@ -67,6 +71,7 @@ export function BeachMap({ selection, showEarlier = false, onSelect, onDrawn }: 
       ref={element}
       map={map}
       extent={COAST}
+      background={OPEN_WATER}
       aria-label="Map of South Carolina's beachfront lines"
       onarcgisViewReadyChange={() => setView(element.current?.view ?? null)}
       onarcgisViewClick={select}

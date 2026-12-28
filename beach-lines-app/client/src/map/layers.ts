@@ -6,7 +6,11 @@ import SimpleFillSymbol from "@arcgis/core/symbols/SimpleFillSymbol.js";
 import SimpleLineSymbol from "@arcgis/core/symbols/SimpleLineSymbol.js";
 
 const SHORELINES = "https://gis.des.sc.gov/gisserver/rest/services/Shorelines/MapServer";
-const ESRI = "https://services.arcgisonline.com/arcgis/rest/services";
+// Public-domain U.S. Geological Survey imagery. It needs no account or key.
+const IMAGERY = "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer";
+
+/** The State shows its lines only when zoomed in further than a long island needs. */
+const LINES_FROM = 600_000;
 
 export const BASELINE_COLOR = "#ffd23f";
 export const SETBACK_COLOR = "#ff5fa2";
@@ -38,17 +42,14 @@ export function createLayers() {
       renderer: line(SETBACK_COLOR, "short-dash", 1.8), definitionExpression: reestablishedOnly,
       title: "Earlier setback line", visible: false,
     }),
-    baseline: layer(12, { renderer: line(BASELINE_COLOR, "solid", 3), title: "Baseline" }),
-    setback: layer(13, { renderer: line(SETBACK_COLOR, "solid", 3), title: "Setback line" }),
+    baseline: layer(12, { renderer: line(BASELINE_COLOR, "solid", 3), title: "Baseline", minScale: LINES_FROM }),
+    setback: layer(13, { renderer: line(SETBACK_COLOR, "solid", 3), title: "Setback line", minScale: LINES_FROM }),
   };
 }
 
 export type BeachLayers = ReturnType<typeof createLayers>;
 
-const tiles = (path: string) => new TileLayer({ url: `${ESRI}/${path}/MapServer` });
-
 export const createBasemap = () => new Basemap({
   title: "Aerial imagery",
-  baseLayers: [tiles("World_Imagery")],
-  referenceLayers: [tiles("Reference/World_Boundaries_and_Places")],
+  baseLayers: [new TileLayer({ url: IMAGERY })],
 });

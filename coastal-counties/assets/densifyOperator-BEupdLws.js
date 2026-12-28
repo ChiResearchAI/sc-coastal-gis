@@ -1,0 +1,1 @@
+import{CO as e,d,f,oT as r,p as i}from"./index-DSAu5oFm.js";import{execute as a,t}from"./operatorDensify-dM7552a1.js";function s(t,s,c={}){let{maxAngleInDegrees:l=0,maxDeviation:u=0,unit:o}=c,n=f(t);return o&&(s=e(s,o,n),u&&=e(u,o,n)),i(a(d(t),s,u,r(l)),n)}t();export{s as densifyExecute};

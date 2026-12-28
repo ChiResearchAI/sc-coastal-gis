@@ -1,0 +1,1 @@
+import{C as e,T as t,b as n,w as r}from"./index-BJBEI7ks.js";import{execute as i,supportsCurves as a}from"./operatorIntersection-BOdKj6-c.js";function o(a,o){let s=r(a);return t(i(e(a),e(o),n(s)),s)}a();export{o as intersectionExecute};

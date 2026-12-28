@@ -19,7 +19,7 @@ export function href({ indicator, county, report }: Route): string {
   if (indicator !== DEFAULT_INDICATOR) params.set("indicator", indicator);
   if (county) params.set("county", county);
   if (county && report) params.set("report", "1");
-  return params.size ? `/?${params}` : "/";
+  return params.size ? `${import.meta.env.BASE_URL}?${params}` : import.meta.env.BASE_URL;
 }
 
 /** The view lives in the address bar, so it can be bookmarked and shared. */

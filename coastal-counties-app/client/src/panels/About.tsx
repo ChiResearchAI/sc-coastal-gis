@@ -1,5 +1,4 @@
-import type { Source } from "../api";
-import { CSV_URL } from "../api";
+import { CSV_URL, SAVED, type Source } from "../api";
 
 export function About({ sources }: { sources: Source[] }) {
   return (
@@ -24,7 +23,10 @@ export function About({ sources }: { sources: Source[] }) {
         </ul>
       </details>
       <p className="no-print"><a href={CSV_URL}>Download all figures (CSV)</a></p>
-      <p className="note">A working example, not deployed production software.</p>
+      <p className="note">
+        A working example, not deployed production software.
+        {SAVED && " This hosted copy shows results saved from the full version, so no database or server runs behind it."}
+      </p>
     </section>
   );
 }

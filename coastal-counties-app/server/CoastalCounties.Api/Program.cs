@@ -7,6 +7,7 @@ using CoastalCounties.Api.Sync;
 using NetTopologySuite.IO.Converters;
 
 var builder = WebApplication.CreateBuilder(args);
+var perMinute = builder.Configuration.GetValue("RateLimit:PerMinute", 120);
 builder.Services.ConfigureHttpJsonOptions(o =>
 {
     o.SerializerOptions.Converters.Add(new JsonStringEnumConverter());
@@ -24,7 +25,7 @@ builder.Services.AddRateLimiter(o =>
     o.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
     o.AddPolicy("per-visitor", context => RateLimitPartition.GetFixedWindowLimiter(
         context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
-        _ => new FixedWindowRateLimiterOptions { PermitLimit = 120, Window = TimeSpan.FromMinutes(1) }));
+        _ => new FixedWindowRateLimiterOptions { PermitLimit = perMinute, Window = TimeSpan.FromMinutes(1) }));
 });
 
 var app = builder.Build();
@@ -40,8 +41,8 @@ app.Use((context, next) =>
     // The Esri SDK needs WebAssembly, blob workers and inline styles; scripts stay same-origin.
     headers.ContentSecurityPolicy =
         "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; " +
-        "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.arcgis.com https://*.arcgisonline.com; " +
-        "connect-src 'self' blob: data: https://*.arcgis.com https://*.arcgisonline.com; " +
+        "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.arcgis.com; " +
+        "connect-src 'self' blob: data: https://*.arcgis.com; " +
         "font-src 'self' data: https://*.arcgis.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
     return next();
 });

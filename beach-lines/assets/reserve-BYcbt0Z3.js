@@ -1,0 +1,1 @@
+import{Tj as e,du as i,lu as n,uu as r}from"./index-BJBEI7ks.js";import{t}from"./EditUnitIdentifiersResult-Dxk34rrJ.js";async function a(a,o,s){let c=i(a),l={...o.toJSON(),f:`json`},u=n({...c.query,...l}),d=r(u,{...s,method:`post`,authMode:`no-prompt`}),f=`${c.path}/unitIdentifiers/reserve`,{data:p}=await e(f,d);return t.fromJSON(p)}export{a as reserve};

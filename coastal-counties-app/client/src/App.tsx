@@ -71,7 +71,7 @@ function Loaded({ data }: { data: Dashboard }) {
         <Headlines data={data} fips={county.fips} />
         <figure className="map-picture">
           <CountyMap key={`${indicator.key}-${fips}`} classes={classes} selected={fips} label={mapLabel} />
-          <figcaption><Legend indicator={indicator} classes={classes} />Base map: Esri and its data providers.</figcaption>
+          <figcaption><Legend indicator={indicator} classes={classes} /></figcaption>
         </figure>
         <ProfileTables data={data} fips={county.fips} />
         {comparison}
@@ -83,7 +83,7 @@ function Loaded({ data }: { data: Dashboard }) {
     <div className="app">
       <a className="skip" href="#panel">Skip the map</a>
       <header className="top">
-        <a href="/">{TITLE}</a>
+        <a href={import.meta.env.BASE_URL}>{TITLE}</a>
         <span>An independent site by CHIRESEARCH TECHNOLOGIES, LLC. Not a State website.</span>
       </header>
       <section className="map" aria-label="Map">

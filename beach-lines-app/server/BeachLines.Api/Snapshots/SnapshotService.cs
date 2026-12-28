@@ -32,6 +32,13 @@ public sealed class SnapshotService(Database db)
             """, new { prefix = digits + "%" })).AsList();
     }
 
+    public async Task<IReadOnlyList<ParcelMatch>> AllParcelsAsync(CancellationToken ct)
+    {
+        await using var c = await db.OpenAsync(ct);
+        return (await c.QueryAsync<ParcelMatch>(
+            "SELECT Id, Pin, AltPin, County, BeachName FROM dbo.Parcel ORDER BY Pin, Id")).AsList();
+    }
+
     /// <summary>Returns the parcels in the order asked for.</summary>
     public async Task<IReadOnlyList<ParcelMatch>> ParcelsAsync(IReadOnlyCollection<int> ids, CancellationToken ct)
     {

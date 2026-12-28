@@ -1,0 +1,1 @@
+import{fO as e}from"./index-DSAu5oFm.js";import{n}from"./applyEditsUtils-DaTBSp1I.js";function t(t){return t.map(t=>{let r=t.editedFeatures,i=e.fromJSON(r?.spatialReference);return r?{layerId:t.id,editedFeatures:n(r,i)}:null}).filter(e=>e!==null)}export{t};

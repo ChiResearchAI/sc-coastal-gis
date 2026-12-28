@@ -1,13 +1,11 @@
 import type { ArcgisMap } from "@arcgis/map-components/components/arcgis-map";
-import Basemap from "@arcgis/core/Basemap.js";
 import Map from "@arcgis/core/Map.js";
 import { watch, whenOnce } from "@arcgis/core/core/reactiveUtils.js";
 import Extent from "@arcgis/core/geometry/Extent.js";
 import type Point from "@arcgis/core/geometry/Point.js";
 import type Polygon from "@arcgis/core/geometry/Polygon.js";
-import * as centroid from "@arcgis/core/geometry/operators/centroidOperator.js";
+import { centroidExecute } from "@arcgis/core/geometry/operators/centroidOperator.js";
 import GeoJSONLayer from "@arcgis/core/layers/GeoJSONLayer.js";
-import TileLayer from "@arcgis/core/layers/TileLayer.js";
 import UniqueValueRenderer from "@arcgis/core/renderers/UniqueValueRenderer.js";
 import SimpleFillSymbol from "@arcgis/core/symbols/SimpleFillSymbol.js";
 import type MapView from "@arcgis/core/views/MapView.js";
@@ -15,9 +13,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { SHAPES_URL } from "../api";
 import type { MapClass } from "../classes";
 
-const COAST = new Extent({ xmin: -81.55, ymin: 32.0, xmax: -78.5, ymax: 34.25, spatialReference: { wkid: 4326 } });
-const canvas = (name: string) =>
-  new TileLayer({ url: `https://services.arcgisonline.com/arcgis/rest/services/Canvas/${name}/MapServer` });
+const COAST = new Extent({ xmin: -81.55, ymin: 31.9, xmax: -78.5, ymax: 34.45, spatialReference: { wkid: 4326 } });
 
 interface Label { name: string; left: string; top: string }
 
@@ -55,12 +51,7 @@ export function CountyMap({ classes, selected, label, onSelect }: Props) {
   const layer = useMemo(() => new GeoJSONLayer({
     url: new URL(SHAPES_URL, location.origin).href, outFields: ["fips", "name"], popupEnabled: false, title: "Counties",
   }), []);
-  const map = useMemo(() => new Map({
-    basemap: new Basemap({
-      title: "Light gray", baseLayers: [canvas("World_Light_Gray_Base")],
-    }),
-    layers: [layer],
-  }), [layer]);
+  const map = useMemo(() => new Map({ layers: [layer] }), [layer]);
 
   useEffect(() => {
     const outline = { color: "#ffffff", width: 1.25 };
@@ -78,7 +69,7 @@ export function CountyMap({ classes, selected, label, onSelect }: Props) {
       const { features } = await layer.queryFeatures({ where: "1=1", returnGeometry: true, outFields: ["fips", "name"], outSpatialReference: view.spatialReference });
       if (gone) return;
       const centers = features.flatMap((f) => {
-        const at = centroid.execute(f.geometry as Polygon);
+        const at = centroidExecute(f.geometry as Polygon);
         return at ? [{ name: String(f.attributes.name), at }] : [];
       });
       const handle = watch(() => [view.extent, view.width, view.height], () => setLabels(place(view, centers)), { initial: true });

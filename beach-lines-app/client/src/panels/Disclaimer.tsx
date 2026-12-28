@@ -1,4 +1,4 @@
-import type { Source } from "../api";
+import { SAVED, type Source } from "../api";
 
 export function Disclaimer({ sources }: { sources: Source[] }) {
   return (
@@ -18,7 +18,10 @@ export function Disclaimer({ sources }: { sources: Source[] }) {
           Data: the State's <a href="https://gis.des.sc.gov/gisserver/rest/services">public map services</a>. Parcels come from the coastal counties and the S.C. GIS Coordination Council.
         </p>
       )}
-      <p className="note">A working example, not deployed production software.</p>
+      <p className="note">
+        A working example, not deployed production software.
+        {SAVED && " This hosted copy shows results saved from the full version, so no database or server runs behind it."}
+      </p>
     </section>
   );
 }

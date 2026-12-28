@@ -10,11 +10,21 @@ import { Access, BeachLines, NourishmentHistory, ParcelLines } from "../panels/F
 import type { Selection } from "../selection";
 import type { Snapshot } from "../useSnapshot";
 
+/** The view goes quiet for a moment between moving and asking for new tiles and lines, so wait for it to stay quiet. */
+async function settled(view: MapView) {
+  await Promise.all(view.map!.allLayers.filter((l) => l.visible).map((l) => view.whenLayerView(l).catch(() => null)));
+  for (let quiet = 0; quiet < 5;) {
+    await whenOnce(() => !view.updating);
+    await new Promise((resolve) => setTimeout(resolve, 200));
+    quiet = view.updating ? 0 : quiet + 1;
+  }
+}
+
 /** Shows the live map until it has drawn, then keeps a still picture that prints reliably. */
 function MapPicture({ selection, alt, showEarlier }: { selection: Selection; alt: string; showEarlier: boolean }) {
   const [picture, setPicture] = useState<string>();
   const capture = async (view: MapView) => {
-    await whenOnce(() => !view.updating);
+    await settled(view);
     setPicture((await view.takeScreenshot({ width: 1400, height: 700 })).dataUrl);
   };
   return (
@@ -24,7 +34,7 @@ function MapPicture({ selection, alt, showEarlier }: { selection: Selection; alt
         : <div className="live"><BeachMap selection={selection} showEarlier={showEarlier} onDrawn={capture} /></div>}
       <figcaption>
         <Legend showEarlier={showEarlier} />
-        Aerial imagery: Esri and its data providers. The photo can make lines look shifted.
+        Aerial imagery: USGS The National Map. The photo can make lines look shifted.
       </figcaption>
     </figure>
   );

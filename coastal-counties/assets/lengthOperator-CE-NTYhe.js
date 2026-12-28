@@ -1,0 +1,1 @@
+import{JD as e,RO as t,_ as n,x as r}from"./index-DSAu5oFm.js";function i(e,i={}){let{unit:a}=i,o=r(e).calculateLength2D(),s=n(e);return o&&a&&s&&(o=t(o,s,a)),o}function a(t,n={}){return e(`json.lengthOperator`,`execute`,`lengthExecute`),i(t,n)}export{a as execute,i as lengthExecute};

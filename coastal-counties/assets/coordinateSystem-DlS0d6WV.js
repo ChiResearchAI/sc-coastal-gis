@@ -1,0 +1,1 @@
+import{NT as e,fO as t,fS as n}from"./index-DSAu5oFm.js";import"./boundedPlane-CgwILjzX.js";import"./sphere-DK14XpMT.js";function r(e,r){return e?n(r):r.isGeographic?t.PlateCarree:r}e(),e();export{r as t};

@@ -1,3 +1,5 @@
+import { savedApi } from "./saved";
+
 export interface Beach { id: number; name: string; linesInEffect: string }
 export interface Parcel { id: number; pin: string | null; altPin: string | null; county: string; beachName: string }
 export interface Source { layer: string; sourceUrl: string; retrievedUtc: string; rowCount: number }
@@ -62,7 +64,7 @@ async function get<T>(path: string, signal?: AbortSignal): Promise<T> {
   return response.json() as Promise<T>;
 }
 
-export const api = {
+const service = {
   about: () => get<About>("/about"),
   beaches: () => get<Beach[]>("/beaches"),
   parcels: (q: string) => get<Parcel[]>(`/parcels?q=${encodeURIComponent(q)}`),
@@ -70,3 +72,7 @@ export const api = {
   beachSnapshot: (id: number, signal?: AbortSignal) => get<BeachSnapshot>(`/beaches/${id}/snapshot`, signal),
   parcelSnapshot: (id: number, signal?: AbortSignal) => get<ParcelSnapshot>(`/parcels/${id}/snapshot`, signal),
 };
+
+/** The copy hosted without a server answers from saved files. */
+export const SAVED = import.meta.env.VITE_STATIC === "true";
+export const api = SAVED ? savedApi : service;

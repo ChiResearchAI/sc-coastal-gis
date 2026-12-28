@@ -71,7 +71,7 @@ export function App() {
     <div className="app">
       <a className="skip" href="#panel">Skip the map</a>
       <header className="top">
-        <a href="/">South Carolina Beach Lines</a>
+        <a href={import.meta.env.BASE_URL}>South Carolina Beach Lines</a>
         <span>An independent site by CHIRESEARCH TECHNOLOGIES, LLC. Not a State website.</span>
       </header>
       <section className="map" aria-label="Map">

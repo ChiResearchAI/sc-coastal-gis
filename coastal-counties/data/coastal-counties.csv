@@ -1,0 +1,124 @@
+place,fips,indicator,unit,period,value,margin_of_error,rating,earlier_period,earlier_value,earlier_margin_of_error,source
+Beaufort County,45013,Population,Count,2019 to 2023,192123,0,,2010 to 2014,168453,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Population,Count,2019 to 2023,238723,0,,2010 to 2014,188835,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Population,Count,2019 to 2023,414711,0,,2010 to 2014,365674,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Population,Count,2019 to 2023,38623,0,,2010 to 2014,38247,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Population,Count,2019 to 2023,164322,0,,2010 to 2014,142772,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Population,Count,2019 to 2023,64200,0,,2010 to 2014,60389,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Population,Count,2019 to 2023,368937,0,,2010 to 2014,283280,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Population,Count,2019 to 2023,30658,0,,2010 to 2014,26042,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Population,Count,2019 to 2023,5212774,0,,2010 to 2014,4727273,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,People per square mile,Density,2019 to 2023,333.5344,0,,2010 to 2014,292.3183,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,People per square mile,Density,2019 to 2023,216.2864,0,,2010 to 2014,171.8365,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,People per square mile,Density,2019 to 2023,451.737,0,,2010 to 2014,399.1379,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,People per square mile,Density,2019 to 2023,36.558,0,,2010 to 2014,36.2019,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,People per square mile,Density,2019 to 2023,289.0912,0,,2010 to 2014,249.0621,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,People per square mile,Density,2019 to 2023,78.9085,0,,2010 to 2014,74.2287,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,People per square mile,Density,2019 to 2023,325.5828,0,,2010 to 2014,249.8229,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,People per square mile,Density,2019 to 2023,46.7965,0,,2010 to 2014,39.7395,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,People per square mile,Density,2019 to 2023,173.3879,0,,2010 to 2014,157.2554,0,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Aged 65 and over,Percent,2019 to 2023,27.9,0.9046,,2010 to 2014,22.5,0.7325,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Aged 65 and over,Percent,2019 to 2023,14.5,0.5458,,2010 to 2014,11.1,0.385,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Aged 65 and over,Percent,2019 to 2023,17.5,0.4591,,2010 to 2014,13.6,0.3353,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Aged 65 and over,Percent,2019 to 2023,20.1,1.3282,,2010 to 2014,17.1,1.2576,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Aged 65 and over,Percent,2019 to 2023,14.8,0.6743,,2010 to 2014,10.8,0.4819,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Aged 65 and over,Percent,2019 to 2023,29.8,1.3801,,2010 to 2014,22.2,1.0879,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Aged 65 and over,Percent,2019 to 2023,25.7,0.5714,,2010 to 2014,18.8,0.4427,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Aged 65 and over,Percent,2019 to 2023,22,1.7255,,2010 to 2014,13.1,1.344,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Aged 65 and over,Percent,2019 to 2023,18.5,0.1207,,2010 to 2014,14.7,0.0876,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Median age,Years,2019 to 2023,47.2,0.3,,2010 to 2014,42,0.4,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Median age,Years,2019 to 2023,36.7,0.2,,2010 to 2014,35,0.1,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Median age,Years,2019 to 2023,39,0.3,,2010 to 2014,36.2,0.2,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Median age,Years,2019 to 2023,42.2,0.4,,2010 to 2014,41.5,0.4,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Median age,Years,2019 to 2023,37.9,0.3,,2010 to 2014,35.7,0.2,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Median age,Years,2019 to 2023,51.6,0.2,,2010 to 2014,47,0.5,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Median age,Years,2019 to 2023,48.2,0.2,,2010 to 2014,42.5,0.2,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Median age,Years,2019 to 2023,44.3,1.1,,2010 to 2014,36.3,0.8,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Median age,Years,2019 to 2023,40.1,0.1,,2010 to 2014,38.3,0.2,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Living in poverty,Percent,2019 to 2023,10.5,1.2525,,2010 to 2014,12.4,1.2121,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Living in poverty,Percent,2019 to 2023,10.3,0.9254,,2010 to 2014,14.5,1.0328,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Living in poverty,Percent,2019 to 2023,11.6,0.8012,,2010 to 2014,18.1,0.8861,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Living in poverty,Percent,2019 to 2023,18.7,2.5533,,2010 to 2014,21.7,2.8303,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Living in poverty,Percent,2019 to 2023,11.5,1.2168,,2010 to 2014,11.8,1.2182,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Living in poverty,Percent,2019 to 2023,14.4,2.0068,,2010 to 2014,21.1,2.0867,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Living in poverty,Percent,2019 to 2023,12.8,0.8072,,2010 to 2014,18.9,0.9195,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Living in poverty,Percent,2019 to 2023,18.3,3.1949,,2010 to 2014,23.5,3.4219,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Living in poverty,Percent,2019 to 2023,14.2,0.2818,,2010 to 2014,18.3,0.2995,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Median household income,Dollars,2019 to 2023,84819,2376,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Median household income,Dollars,2019 to 2023,82327,1936,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Median household income,Dollars,2019 to 2023,84320,1939,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Median household income,Dollars,2019 to 2023,48779,1834,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Median household income,Dollars,2019 to 2023,76896,3033,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Median household income,Dollars,2019 to 2023,66734,3507,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Median household income,Dollars,2019 to 2023,64623,1669,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Median household income,Dollars,2019 to 2023,63503,3192,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Median household income,Dollars,2019 to 2023,66818,504,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Homes,Count,2019 to 2023,101177,122,,2010 to 2014,93480,325,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Homes,Count,2019 to 2023,97512,143,,2010 to 2014,75440,230,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Homes,Count,2019 to 2023,206299,172,,2010 to 2014,173504,540,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Homes,Count,2019 to 2023,19994,64,,2010 to 2014,19782,92,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Homes,Count,2019 to 2023,66435,119,,2010 to 2014,56357,129,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Homes,Count,2019 to 2023,36704,40,,2010 to 2014,33823,79,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Homes,Count,2019 to 2023,211686,115,,2010 to 2014,189111,292,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Homes,Count,2019 to 2023,13868,26,,2010 to 2014,10580,77,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Homes,Count,2019 to 2023,2401638,448,,2010 to 2014,2160383,396,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Seasonal homes,Percent,2019 to 2023,14.9065,0.8656,,2010 to 2014,20.8248,0.9107,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Seasonal homes,Percent,2019 to 2023,1.1373,0.3118,,2010 to 2014,3.4266,0.5805,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Seasonal homes,Percent,2019 to 2023,5.6331,0.4624,,2010 to 2014,5.2961,0.3575,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Seasonal homes,Percent,2019 to 2023,8.6626,1.205,,2010 to 2014,9.7563,1.2073,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Seasonal homes,Percent,2019 to 2023,0.6292,0.2574,,2010 to 2014,1.1285,0.3797,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Seasonal homes,Percent,2019 to 2023,22.251,1.659,,2010 to 2014,21.4381,1.6106,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Seasonal homes,Percent,2019 to 2023,19.2332,0.6646,,2010 to 2014,22.3689,0.776,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Seasonal homes,Percent,2019 to 2023,3.2954,1.5864,,2010 to 2014,3.1569,1.6917,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Seasonal homes,Percent,2019 to 2023,4.6655,0.1102,,2010 to 2014,5.8474,0.1242,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Mobile homes,Percent,2019 to 2023,9.6,0.7422,,2010 to 2014,9.5,0.7106,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Mobile homes,Percent,2019 to 2023,15,0.854,,2010 to 2014,18.9,0.9819,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Mobile homes,Percent,2019 to 2023,4.9,0.4227,,2010 to 2014,6.4,0.3931,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Mobile homes,Percent,2019 to 2023,37.5,2.7582,,2010 to 2014,37,2.2378,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Mobile homes,Percent,2019 to 2023,12.1,1.1483,,2010 to 2014,14.5,1.057,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Mobile homes,Percent,2019 to 2023,17.5,1.4984,,2010 to 2014,18.6,1.1641,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Mobile homes,Percent,2019 to 2023,13.1,0.6552,,2010 to 2014,14,0.5194,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Mobile homes,Percent,2019 to 2023,26.6,3.9729,,2010 to 2014,31.4,3.4613,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Mobile homes,Percent,2019 to 2023,14.7,0.2133,,2010 to 2014,16.9,0.192,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Homes built before 1980,Percent,2019 to 2023,17.0019,1.0684,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Homes built before 1980,Percent,2019 to 2023,20.2006,1.2798,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Homes built before 1980,Percent,2019 to 2023,35.2905,1.0786,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Homes built before 1980,Percent,2019 to 2023,35.7357,3.3282,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Homes built before 1980,Percent,2019 to 2023,20.3402,1.6685,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Homes built before 1980,Percent,2019 to 2023,27.9888,2.2298,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Homes built before 1980,Percent,2019 to 2023,16.8958,0.7437,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Homes built before 1980,Percent,2019 to 2023,19.837,3.6057,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Homes built before 1980,Percent,2019 to 2023,33.6302,0.2978,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Median home value,Dollars,2019 to 2023,407600,11562,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Berkeley County,45015,Median home value,Dollars,2019 to 2023,280300,5688,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Charleston County,45019,Median home value,Dollars,2019 to 2023,450800,8748,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Colleton County,45029,Median home value,Dollars,2019 to 2023,145900,14789,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Dorchester County,45035,Median home value,Dollars,2019 to 2023,294400,5491,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Georgetown County,45043,Median home value,Dollars,2019 to 2023,262300,20313,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Horry County,45051,Median home value,Dollars,2019 to 2023,260500,4930,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Jasper County,45053,Median home value,Dollars,2019 to 2023,269400,44758,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+South Carolina,45,Median home value,Dollars,2019 to 2023,236700,1344,,,,,"U.S. Census Bureau, American Community Survey 5-year estimates"
+Beaufort County,45013,Hurricane losses per year,Dollars,December 2025 release,200604699.3898,,Very High,,,,FEMA National Risk Index
+Berkeley County,45015,Hurricane losses per year,Dollars,December 2025 release,116404510.294,,Very High,,,,FEMA National Risk Index
+Charleston County,45019,Hurricane losses per year,Dollars,December 2025 release,281333148.3727,,Very High,,,,FEMA National Risk Index
+Colleton County,45029,Hurricane losses per year,Dollars,December 2025 release,20143320.3082,,Relatively High,,,,FEMA National Risk Index
+Dorchester County,45035,Hurricane losses per year,Dollars,December 2025 release,84454199.8768,,Very High,,,,FEMA National Risk Index
+Georgetown County,45043,Hurricane losses per year,Dollars,December 2025 release,63561453.3308,,Very High,,,,FEMA National Risk Index
+Horry County,45051,Hurricane losses per year,Dollars,December 2025 release,200471151.763,,Very High,,,,FEMA National Risk Index
+Jasper County,45053,Hurricane losses per year,Dollars,December 2025 release,21531992.4788,,Relatively High,,,,FEMA National Risk Index
+Beaufort County,45013,Coastal flood losses per year,Dollars,December 2025 release,9822035.9523,,Relatively High,,,,FEMA National Risk Index
+Berkeley County,45015,Coastal flood losses per year,Dollars,December 2025 release,2534195.729,,Relatively Moderate,,,,FEMA National Risk Index
+Charleston County,45019,Coastal flood losses per year,Dollars,December 2025 release,35634176.3489,,Very High,,,,FEMA National Risk Index
+Colleton County,45029,Coastal flood losses per year,Dollars,December 2025 release,1302133.7361,,Relatively Moderate,,,,FEMA National Risk Index
+Dorchester County,45035,Coastal flood losses per year,Dollars,December 2025 release,542333.508,,Relatively Moderate,,,,FEMA National Risk Index
+Georgetown County,45043,Coastal flood losses per year,Dollars,December 2025 release,3105177.0362,,Relatively High,,,,FEMA National Risk Index
+Horry County,45051,Coastal flood losses per year,Dollars,December 2025 release,3954503.6154,,Relatively High,,,,FEMA National Risk Index
+Jasper County,45053,Coastal flood losses per year,Dollars,December 2025 release,300510.5647,,Relatively Low,,,,FEMA National Risk Index
+Beaufort County,45013,Inland flood losses per year,Dollars,December 2025 release,19667517.9588,,Relatively Moderate,,,,FEMA National Risk Index
+Berkeley County,45015,Inland flood losses per year,Dollars,December 2025 release,25456164.8016,,Relatively Moderate,,,,FEMA National Risk Index
+Charleston County,45019,Inland flood losses per year,Dollars,December 2025 release,44209892.8739,,Relatively Moderate,,,,FEMA National Risk Index
+Colleton County,45029,Inland flood losses per year,Dollars,December 2025 release,5347325.7014,,Relatively Low,,,,FEMA National Risk Index
+Dorchester County,45035,Inland flood losses per year,Dollars,December 2025 release,22551047.0955,,Relatively Moderate,,,,FEMA National Risk Index
+Georgetown County,45043,Inland flood losses per year,Dollars,December 2025 release,12293605.5461,,Relatively Low,,,,FEMA National Risk Index
+Horry County,45051,Inland flood losses per year,Dollars,December 2025 release,40258485.2977,,Relatively Moderate,,,,FEMA National Risk Index
+Jasper County,45053,Inland flood losses per year,Dollars,December 2025 release,2984064.8441,,Very Low,,,,FEMA National Risk Index

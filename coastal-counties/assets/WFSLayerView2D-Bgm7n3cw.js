@@ -1,0 +1,1 @@
+import{$k as e,Ck as r}from"./index-DSAu5oFm.js";import{n,t}from"./FeatureLikeLayerView-DjCXr6y9.js";var i=class extends t{constructor(){super(...arguments),this.layer=null}},a=class extends n(i){};a=e([r(`esri.views.2d.layers.WFSLayerView2D`)],a);var o=a;export{o as default};

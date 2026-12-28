@@ -1,0 +1,1 @@
+import{$O as e,uk as t}from"./index-DSAu5oFm.js";function n(n){return t(n)||e(n)?0:1}export{n as t};

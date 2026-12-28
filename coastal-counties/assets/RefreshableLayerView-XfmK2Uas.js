@@ -1,0 +1,1 @@
+import{$k as e,Ck as t,YM as n,rA as r,wN as i}from"./index-DSAu5oFm.js";var a=a=>{let o=class extends a{initialize(){this.addHandles(r(()=>this.layer,`refresh`,e=>{this.doRefresh(e.dataChanged).catch(e=>{n(e)||i.getLogger(this).error(e)})}),`RefreshableLayerView`)}};return o=e([t(`esri.views.layers.RefreshableLayerView`)],o)};export{a as t};
