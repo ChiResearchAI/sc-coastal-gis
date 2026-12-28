@@ -1,1 +1,0 @@
-import{$x as e,Lx as r,mO as n}from"./index-BJBEI7ks.js";import{t}from"./projectPointToVector-PpV_pfWA.js";import{t as i}from"./dehydratedPoint-B3iX4ubX.js";function a(n,i,a,s){return i==null||s==null||n.length<2?!1:r(i,s)?e(n,i,0,a,s,0,1):(o.x=n[0],o.y=n[1],o.z=n[2],o.spatialReference=i,t(o,a,s))}var o=i(0,0,0,n.WGS84);export{a as t};

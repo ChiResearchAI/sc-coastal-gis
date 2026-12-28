@@ -1,1 +1,0 @@
-import{n}from"./OperatorCrosses-DsNggGm4.js";import{N as t,O as e}from"./index-BJBEI7ks.js";var r=new n;function i(n,t,e){return r.execute(n,t,e,null)}function a(n,r){let a=e(n);return i(a.getGeometry(),t(r),a.getSpatialReference())}export{a as crossesExecute};

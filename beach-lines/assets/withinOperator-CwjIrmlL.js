@@ -1,0 +1,1 @@
+import{n}from"./OperatorWithin-B7CHTE5l.js";import{N as t,O as e}from"./index-Ba9xI1Re.js";var r=new n;function i(n,t,e){return r.execute(n,t,e,null)}function a(n,r){let a=e(n);return i(a.getGeometry(),t(r),a.getSpatialReference())}export{a as withinExecute};

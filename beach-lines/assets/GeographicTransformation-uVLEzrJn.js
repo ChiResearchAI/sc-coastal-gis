@@ -1,1 +1,0 @@
-export{vt as create,Ut as createFromWKT}from"./index-BJBEI7ks.js";

@@ -1,0 +1,1 @@
+import{Qt as e,Rt as t}from"./index-Ba9xI1Re.js";var n=class extends e{getOperatorType(){return 2}execute(e,n,r,i){return t(e,n,r,3,i)}};export{n as OperatorEquals};

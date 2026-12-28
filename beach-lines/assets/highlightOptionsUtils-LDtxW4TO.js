@@ -1,1 +1,0 @@
-import"./index-BJBEI7ks.js";function e(e){return e?.name??`default`}export{e as t};

@@ -11,6 +11,14 @@ const PROMPTS = {
   parcel: { label: "Parcel number (PIN or tax map number)", button: "Find parcel" },
 };
 
+/** Shown as one-click examples. The landing page links to the same addresses. */
+const EXAMPLES = [
+  "23 S Forest Beach Dr, Hilton Head Island, SC",
+  "1300 N Ocean Blvd, North Myrtle Beach, SC",
+  "101 Palmetto Blvd, Edisto Beach, SC",
+  "1 Center St, Folly Beach, SC",
+];
+
 export function Search({ onSelect }: { onSelect: (selection: Selection) => void }) {
   const [mode, setMode] = useState<Mode>("address");
   const [beaches, setBeaches] = useState<Beach[]>([]);
@@ -23,8 +31,8 @@ export function Search({ onSelect }: { onSelect: (selection: Selection) => void 
 
   const change = (next: Mode) => { setMode(next); setText(""); setResults(null); };
 
-  const search = async () => {
-    const query = text.trim();
+  const search = async (value = text) => {
+    const query = value.trim();
     if (query.length < 4) return setResults({ message: "Enter at least 4 characters.", parcels: [] });
     setBusy(true);
     setResults(null);
@@ -36,6 +44,14 @@ export function Search({ onSelect }: { onSelect: (selection: Selection) => void 
       setBusy(false);
     }
   };
+
+  const tryAddress = (address: string) => { setText(address); void search(address); };
+
+  // A link can open the page with an address already searched.
+  useEffect(() => {
+    const address = new URLSearchParams(location.search).get("address")?.slice(0, 200);
+    if (address) tryAddress(address);
+  }, []);
 
   return (
     <section aria-label="Find a place">
@@ -67,6 +83,17 @@ export function Search({ onSelect }: { onSelect: (selection: Selection) => void 
             </calcite-button>
           </div>
         </form>
+      )}
+
+      {mode === "address" && (
+        <div className="examples">
+          <p id={`${inputId}-examples`}>Try an example address:</p>
+          <ul aria-labelledby={`${inputId}-examples`}>
+            {EXAMPLES.map((address) => (
+              <li key={address}><button type="button" disabled={busy} onClick={() => tryAddress(address)}>{address}</button></li>
+            ))}
+          </ul>
+        </div>
       )}
 
       <div role="status">{results && <p>{results.message}</p>}</div>

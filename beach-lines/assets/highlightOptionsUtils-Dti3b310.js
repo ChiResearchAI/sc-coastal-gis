@@ -1,0 +1,1 @@
+import"./index-Ba9xI1Re.js";function e(e){return e?.name??`default`}export{e as t};
