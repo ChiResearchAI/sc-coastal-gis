@@ -51,4 +51,3 @@ Automated checks don't cover everything in WCAG; a manual screen-reader review i
 
 - The census layers hold the years stated in each layer. The Census Bureau may have newer figures.
 - Dollar figures have no earlier comparison because that would need an inflation adjustment.
-- The base map needs an ArcGIS account in the firm's name before public use.

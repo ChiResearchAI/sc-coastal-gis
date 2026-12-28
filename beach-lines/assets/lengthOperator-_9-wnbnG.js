@@ -1,0 +1,1 @@
+import{BO as e,N as t,XD as n,k as r}from"./index-BJBEI7ks.js";function i(n,i={}){let{unit:a}=i,o=t(n).calculateLength2D(),s=r(n);return o&&a&&s&&(o=e(o,s,a)),o}function a(e,t={}){return n(`json.lengthOperator`,`execute`,`lengthExecute`),i(e,t)}export{a as execute,i as lengthExecute};

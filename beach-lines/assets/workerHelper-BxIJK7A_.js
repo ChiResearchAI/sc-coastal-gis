@@ -1,0 +1,1 @@
+import{r,t}from"./InterleavedLayout-S709tNdQ.js";function n(t,n){return n.push(t.buffer),{buffer:t.buffer,layout:new r(t.layout)}}function e(r){return new t(r.layout).createView(r.buffer)}export{e as n,n as t};

@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-DRW34idl.js";import{n as t}from"./Centroid-CA-TwbbN-D2r-fffn.js";var e=n({OperatorCentroid2D:()=>r}),r=class{getOperatorType(){return 10205}accelerateGeometry(n,t,e){return!1}canAccelerateGeometry(n){return!1}supportsCurves(){return!0}execute(n,e){return t(n)}};export{r as n,e as t};

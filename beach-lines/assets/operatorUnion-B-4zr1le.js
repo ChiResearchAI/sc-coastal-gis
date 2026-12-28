@@ -1,0 +1,1 @@
+import{En as e,nO as t}from"./index-BJBEI7ks.js";var n=new e;function r(e,r){return n.executeMany(new t(e),r,null).next()}export{r as executeMany};

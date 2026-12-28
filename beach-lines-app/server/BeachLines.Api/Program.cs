@@ -6,6 +6,7 @@ using BeachLines.Api.Snapshots;
 using BeachLines.Api.Sync;
 
 var builder = WebApplication.CreateBuilder(args);
+var perMinute = builder.Configuration.GetValue("RateLimit:PerMinute", 120);
 builder.Services.ConfigureHttpJsonOptions(o =>
     o.SerializerOptions.Converters.Add(new JsonStringEnumConverter()));
 builder.Services.AddSingleton<Database>();
@@ -21,7 +22,7 @@ builder.Services.AddRateLimiter(o =>
     o.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
     o.AddPolicy("per-visitor", context => RateLimitPartition.GetFixedWindowLimiter(
         context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
-        _ => new FixedWindowRateLimiterOptions { PermitLimit = 120, Window = TimeSpan.FromMinutes(1) }));
+        _ => new FixedWindowRateLimiterOptions { PermitLimit = perMinute, Window = TimeSpan.FromMinutes(1) }));
 });
 
 var app = builder.Build();
@@ -37,8 +38,8 @@ app.Use((context, next) =>
     // The Esri SDK needs WebAssembly, blob workers and inline styles; scripts stay same-origin.
     headers.ContentSecurityPolicy =
         "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; " +
-        "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.arcgis.com https://*.arcgisonline.com https://gis.des.sc.gov; " +
-        "connect-src 'self' blob: data: https://*.arcgis.com https://*.arcgisonline.com https://gis.des.sc.gov; " +
+        "style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.arcgis.com https://basemap.nationalmap.gov https://gis.des.sc.gov; " +
+        "connect-src 'self' blob: data: https://*.arcgis.com https://basemap.nationalmap.gov https://gis.des.sc.gov; " +
         "font-src 'self' data: https://*.arcgis.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
     return next();
 });
@@ -66,6 +67,10 @@ api.MapGet("/parcels", async (string? q, SnapshotService s, CancellationToken ct
     q is { Length: > 0 and <= 50 }
         ? Results.Ok(await s.SearchParcelsAsync(q, ct))
         : Results.BadRequest(new { error = "Enter a parcel number of up to 50 characters." }));
+
+// The export of the saved copy reads this; it is off on a public service.
+if (app.Configuration.GetValue("AllowExport", false))
+    api.MapGet("/parcels/all", (SnapshotService s, CancellationToken ct) => s.AllParcelsAsync(ct));
 
 api.MapGet("/parcels/{id:int}/snapshot", async (int id, SnapshotService s, UsageCounter usage, CancellationToken ct) =>
 {

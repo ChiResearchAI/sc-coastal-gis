@@ -1,0 +1,1 @@
+import{N as e,O as t,vn as n}from"./index-BJBEI7ks.js";var r=new n;function i(e,t,n){return r.execute(e,t,n)}function a(n,r){let a=t(n);return i(a.getGeometry(),e(r),a.getSpatialReference())}export{a as disjointExecute};

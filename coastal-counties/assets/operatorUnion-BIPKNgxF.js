@@ -1,0 +1,1 @@
+import{eO as e,ln as t}from"./index-DSAu5oFm.js";var n=new t;function r(t,r){return n.executeMany(new e(t),r,null).next()}export{r as executeMany};

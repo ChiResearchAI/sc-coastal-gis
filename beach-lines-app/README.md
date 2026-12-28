@@ -41,6 +41,8 @@ The first start copies the State's data, which takes about a minute. For a serve
 |---|---|
 | `ConnectionStrings:BeachLines` | SQL Server connection. Never put it in a file in this folder. |
 | `Sync:MaxAgeDays` | How old the copy may get before it is refreshed |
+| `RateLimit:PerMinute` | Requests allowed per visitor each minute, 120 unless set |
+| `AllowExport` | Turns on the parcel list that `client/scripts/export-saved.mjs` reads. Leave it off on a public service |
 | `Geocoder:Url` | U.S. Census geocoder, which needs no key |
 
 ## Test it
@@ -61,4 +63,4 @@ Automated checks don't cover everything in WCAG; a manual screen-reader review i
   `SourceValues.cs` and `client/src/map/layers.ts` when the State establishes the next set of lines.
 - The State publishes no setback line for Folly Beach, so that beach has no rate.
 - The Census geocoder places an address along its street, so the person chooses the parcel.
-- The aerial imagery needs an ArcGIS account in the firm's name before public use.
+- The aerial imagery is the U.S. Geological Survey's public-domain layer. It gets soft at the closest zoom levels.
