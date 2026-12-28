@@ -1,0 +1,32 @@
+{
+  "name": "beach-lines-client",
+  "version": "0.1.0",
+  "scripts": {
+    "assets": "node scripts/copy-assets.mjs",
+    "dev": "npm run assets && vite",
+    "build": "npm run assets && tsc --noEmit && vite build",
+    "test": "vitest run src",
+    "test:browser": "vitest run tests --testTimeout 120000"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@arcgis/core": "5.2",
+    "@arcgis/map-components": "5.2",
+    "@esri/calcite-components": "5.2",
+    "echarts": "^6.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "1.66",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
